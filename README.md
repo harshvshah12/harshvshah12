@@ -60,6 +60,10 @@ Engineering end-to-end systems where **real-time computer vision**, **agentic AI
 
 <br/>
 
+<img src="./assets/crimson-activity-calendar.svg?v=1" alt="Crimson Contribution Calendar & Activity Overview" width="100%" />
+
+<br/>
+
 <img src="https://streak-stats.demolab.com?user=harshvshah12&hide_border=true&background=0D0E12&border=2A1215&stroke=2A1215&ring=FF1E42&fire=FF1E42&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FF1E42&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak Stats" />
 
 </div>
