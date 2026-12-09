@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" fill="none">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12" />
+      <stop offset="100%" stop-color="#0E1324" />
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="barPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BE185D" />
+      <stop offset="100%" stop-color="#FF2E63" />
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6D28D9" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E63" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28" />
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .h-title {
+        font-family: 'Segoe UI', -apple-system, Roboto, sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        letter-spacing: 1px;
+        fill: #F8FAFC;
+      }
+      .h-sub {
+        font-family: 'JetBrains Mono', Consolas, monospace;
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        fill: #64748B;
+      }
+      .lbl {
+        font-family: 'Segoe UI', -apple-system, Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #CBD5E1;
+      }
+      .val {
+        font-family: 'JetBrains Mono', Consolas, monospace;
+        font-size: 12px;
+        fill: #94A3B8;
+      }
+      .bar-anim {
+        transform-origin: left center;
+        animation: growBar 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @keyframes growBar {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      .radar-poly {
+        stroke-dasharray: 900;
+        stroke-dashoffset: 900;
+        animation: drawRadar 2s ease-out forwards;
+      }
+      @keyframes drawRadar {
+        to { stroke-dashoffset: 0; }
+      }
+      .node-pulse {
+        animation: nodePulse 2.4s ease-in-out infinite;
+      }
+      @keyframes nodePulse {
+        0%, 100% { r: 4.5; opacity: 1; }
+        50% { r: 6.5; opacity: 0.65; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left Card: Language Breakdown (Real Data: 29 typed public non-fork repos / 33 total) -->
+  <rect x="8" y="8" width="580" height="384" rx="16" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.5" />
+  <text x="36" y="42" class="h-sub">TELEMETRY // 33 ORIGINAL PUBLIC REPOS</text>
+  <text x="36" y="66" class="h-title">PRIMARY LANGUAGE DISTRIBUTION</text>
+  <line x1="36" y1="82" x2="560" y2="82" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Bar 1: TypeScript (11) -->
+  <text x="36" y="114" class="lbl">TypeScript</text>
+  <text x="556" y="114" text-anchor="end" class="val">11 repos (37.9%)</text>
+  <rect x="36" y="124" width="520" height="12" rx="6" fill="#0F172A" />
+  <rect x="36" y="124" width="380" height="12" rx="6" fill="url(#barCyan)" class="bar-anim" filter="url(#neonGlow)" />
+
+  <!-- Bar 2: HTML / Web (7) -->
+  <text x="36" y="164" class="lbl">HTML / Web</text>
+  <text x="556" y="164" text-anchor="end" class="val">7 repos (24.1%)</text>
+  <rect x="36" y="174" width="520" height="12" rx="6" fill="#0F172A" />
+  <rect x="36" y="174" width="242" height="12" rx="6" fill="url(#barPink)" class="bar-anim" filter="url(#neonGlow)" />
+
+  <!-- Bar 3: Python (6) -->
+  <text x="36" y="214" class="lbl">Python</text>
+  <text x="556" y="214" text-anchor="end" class="val">6 repos (20.7%)</text>
+  <rect x="36" y="224" width="520" height="12" rx="6" fill="#0F172A" />
+  <rect x="36" y="224" width="207" height="12" rx="6" fill="url(#barPurple)" class="bar-anim" filter="url(#neonGlow)" />
+
+  <!-- Bar 4: JavaScript (3) -->
+  <text x="36" y="264" class="lbl">JavaScript</text>
+  <text x="556" y="264" text-anchor="end" class="val">3 repos (10.3%)</text>
+  <rect x="36" y="274" width="520" height="12" rx="6" fill="#0F172A" />
+  <rect x="36" y="274" width="104" height="12" rx="6" fill="url(#barEmerald)" class="bar-anim" />
+
+  <!-- Bar 5: Dart + Luau (2) -->
+  <text x="36" y="314" class="lbl">Dart &amp; Luau</text>
+  <text x="556" y="314" text-anchor="end" class="val">2 repos (6.9%)</text>
+  <rect x="36" y="324" width="520" height="12" rx="6" fill="#0F172A" />
+  <rect x="36" y="324" width="70" height="12" rx="6" fill="#F59E0B" class="bar-anim" />
+
+  <text x="36" y="368" class="h-sub">LIVE SNAPSHOT · VERIFIED VIA GITHUB REST API</text>
+
+  <!-- Right Card: Domain Radar Matrix -->
+  <rect x="612" y="8" width="580" height="384" rx="16" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.5" />
+  <text x="640" y="42" class="h-sub">ARCHITECTURE // ORCHESTRA CLUSTERS</text>
+  <text x="640" y="66" class="h-title">ENGINEERING DOMAIN MATRIX</text>
+  <line x1="640" y1="82" x2="1164" y2="82" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Radar Center: (902, 232), Max Radius: 108 -->
+  <!-- Pentagon Concentric Rings -->
+  <polygon points="902,124 1005,199 965,319 839,319 799,199" stroke="#1E293B" stroke-width="1.2" fill="none" />
+  <polygon points="902,151 979,207 950,297 854,297 825,207" stroke="#1E293B" stroke-width="1" fill="none" />
+  <polygon points="902,178 953,215 934,276 870,276 851,215" stroke="#1E293B" stroke-width="1" fill="none" />
+  <polygon points="902,205 928,224 918,254 886,254 876,224" stroke="#1E293B" stroke-width="1" fill="none" />
+
+  <!-- Axis Lines -->
+  <line x1="902" y1="232" x2="902" y2="124" stroke="#1E293B" stroke-width="1" />
+  <line x1="902" y1="232" x2="1005" y2="199" stroke="#1E293B" stroke-width="1" />
+  <line x1="902" y1="232" x2="965" y2="319" stroke="#1E293B" stroke-width="1" />
+  <line x1="902" y1="232" x2="839" y2="319" stroke="#1E293B" stroke-width="1" />
+  <line x1="902" y1="232" x2="799" y2="199" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Data Polygon (CV/AI 95%, Agentic/DevTools 92%, Full-Stack/ML 90%, 3D WebGL 86%, Game/Creative 78%) -->
+  <polygon
+    points="902,130 997,201 959,310 848,307 822,206"
+    fill="url(#radarFill)"
+    stroke="#FF2E63"
+    stroke-width="2.2"
+    class="radar-poly"
+    filter="url(#neonGlow)"
+  />
+
+  <!-- Pulsing Vertex Nodes -->
+  <circle cx="902" cy="130" r="4.5" fill="#38BDF8" class="node-pulse" filter="url(#neonGlow)" />
+  <circle cx="997" cy="201" r="4.5" fill="#FF2E63" class="node-pulse" filter="url(#neonGlow)" />
+  <circle cx="959" cy="310" r="4.5" fill="#A855F7" class="node-pulse" filter="url(#neonGlow)" />
+  <circle cx="848" cy="307" r="4.5" fill="#34D399" class="node-pulse" filter="url(#neonGlow)" />
+  <circle cx="822" cy="206" r="4.5" fill="#F59E0B" class="node-pulse" filter="url(#neonGlow)" />
+
+  <!-- Axis Labels -->
+  <text x="902" y="110" text-anchor="middle" class="lbl">Computer Vision &amp; Edge AI</text>
+  <text x="1018" y="198" text-anchor="start" class="lbl">Agentic Systems</text>
+  <text x="1018" y="214" text-anchor="start" class="val">&amp; DevTools</text>
+  <text x="972" y="340" text-anchor="start" class="lbl">Full-Stack &amp; ML</text>
+  <text x="832" y="340" text-anchor="end" class="lbl">3D WebGL &amp; Shaders</text>
+  <text x="786" y="198" text-anchor="end" class="lbl">Creative &amp; Game</text>
+  <text x="786" y="214" text-anchor="end" class="val">Physics / Audio</text>
+</svg>
