@@ -15,9 +15,9 @@
     </style>
   </defs>
   <rect x="4" y="4" width="1112" height="228" rx="14" fill="#0D0E12" stroke="#2A1215" stroke-width="1.5"/>
-  <text x="28" y="34" class="title">321 contributions in the last year</text>
+  <text x="28" y="34" class="title">294 contributions in the last year</text>
   <text x="290" y="34" class="mono">Current Streak: </text>
-  <text x="398" y="34" class="accent">4d</text>
+  <text x="398" y="34" class="accent">3d</text>
   <text x="438" y="34" class="mono">Best: </text>
   <text x="476" y="34" class="accent">5d</text>
   <text x="720" y="34" text-anchor="end" class="mono">Less</text>
@@ -295,7 +295,7 @@
   <rect x="568" y="126" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.54s"/>
   <rect x="568" y="141" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.54s"/>
   <rect x="568" y="156" width="12" height="12" rx="2.5" fill="#7F1D1D" class="cell" style="animation-delay:0.54s"/>
-  <rect x="583" y="66" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.555s"/>
+  <rect x="583" y="66" width="12" height="12" rx="2.5" fill="#450A0A" class="cell" style="animation-delay:0.555s"/>
   <rect x="583" y="81" width="12" height="12" rx="2.5" fill="#450A0A" class="cell" style="animation-delay:0.555s"/>
   <rect x="583" y="96" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.555s"/>
   <rect x="583" y="111" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.555s"/>
@@ -305,10 +305,10 @@
   <rect x="598" y="66" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.57s"/>
   <rect x="598" y="81" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.57s"/>
   <rect x="598" y="96" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.57s"/>
-  <rect x="598" y="111" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.57s"/>
+  <rect x="598" y="111" width="12" height="12" rx="2.5" fill="#450A0A" class="cell" style="animation-delay:0.57s"/>
   <rect x="598" y="126" width="12" height="12" rx="2.5" fill="#7F1D1D" class="cell" style="animation-delay:0.57s"/>
   <rect x="598" y="141" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.57s"/>
-  <rect x="598" y="156" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.57s"/>
+  <rect x="598" y="156" width="12" height="12" rx="2.5" fill="#450A0A" class="cell" style="animation-delay:0.57s"/>
   <text x="613" y="56" class="mono">Sep</text>
   <rect x="613" y="66" width="12" height="12" rx="2.5" fill="#450A0A" class="cell" style="animation-delay:0.585s"/>
   <rect x="613" y="81" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.585s"/>
@@ -407,7 +407,6 @@
   <rect x="808" y="81" width="12" height="12" rx="2.5" fill="#450A0A" class="cell" style="animation-delay:0.78s"/>
   <rect x="808" y="96" width="12" height="12" rx="2.5" fill="#7F1D1D" class="cell" style="animation-delay:0.78s"/>
   <rect x="808" y="111" width="12" height="12" rx="2.5" fill="#450A0A" class="cell" style="animation-delay:0.78s"/>
-  <rect x="808" y="126" width="12" height="12" rx="2.5" fill="#DC2626" class="cell" style="animation-delay:0.78s"/>
   <line x1="846" y1="48" x2="846" y2="210" stroke="#2A1215" stroke-width="1.2"/>
   <text x="978" y="34" text-anchor="middle" class="title">Activity Overview</text>
   <line x1="926" y1="130" x2="1030" y2="130" stroke="#2A1215" stroke-width="2"/>
