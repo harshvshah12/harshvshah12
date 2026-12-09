@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06080F" />
+      <stop offset="55%" stop-color="#0B1020" />
+      <stop offset="100%" stop-color="#130B24" />
+    </linearGradient>
+    <linearGradient id="crimsonNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E63" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="moonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E63" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="gridFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22" />
+    </linearGradient>
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glowStrong" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1184" height="324" rx="18" />
+    </clipPath>
+    <style>
+      .title-main {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+        font-size: 56px;
+        letter-spacing: -1.5px;
+      }
+      .jp-sub {
+        font-family: 'Yu Gothic', 'Meiryo', 'Segoe UI', sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 5px;
+      }
+      .hud-mono {
+        font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+      }
+      .scanline {
+        animation: scanMove 6s linear infinite;
+      }
+      @keyframes scanMove {
+        0% { transform: translateY(-40px); opacity: 0; }
+        10% { opacity: 0.35; }
+        90% { opacity: 0.35; }
+        100% { transform: translateY(360px); opacity: 0; }
+      }
+      .petal-1 { animation: petalFall1 9s ease-in-out infinite; }
+      .petal-2 { animation: petalFall2 11s ease-in-out infinite; }
+      .petal-3 { animation: petalFall3 8s ease-in-out infinite; }
+      .petal-4 { animation: petalFall4 12s ease-in-out infinite; }
+      .petal-5 { animation: petalFall5 10s ease-in-out infinite; }
+      @keyframes petalFall1 {
+        0% { transform: translate(0px, -20px) rotate(0deg); opacity: 0; }
+        15% { opacity: 0.85; }
+        85% { opacity: 0.85; }
+        100% { transform: translate(-90px, 340px) rotate(240deg); opacity: 0; }
+      }
+      @keyframes petalFall2 {
+        0% { transform: translate(0px, -30px) rotate(20deg); opacity: 0; }
+        15% { opacity: 0.75; }
+        85% { opacity: 0.75; }
+        100% { transform: translate(-130px, 350px) rotate(300deg); opacity: 0; }
+      }
+      @keyframes petalFall3 {
+        0% { transform: translate(0px, -10px) rotate(45deg); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translate(-70px, 330px) rotate(190deg); opacity: 0; }
+      }
+      @keyframes petalFall4 {
+        0% { transform: translate(0px, -25px) rotate(10deg); opacity: 0; }
+        15% { opacity: 0.65; }
+        85% { opacity: 0.65; }
+        100% { transform: translate(-110px, 340px) rotate(270deg); opacity: 0; }
+      }
+      @keyframes petalFall5 {
+        0% { transform: translate(0px, -15px) rotate(60deg); opacity: 0; }
+        20% { opacity: 0.8; }
+        80% { opacity: 0.8; }
+        100% { transform: translate(-80px, 340px) rotate(220deg); opacity: 0; }
+      }
+      .pulse-ring {
+        transform-origin: 990px 155px;
+        animation: ringSpin 22s linear infinite;
+      }
+      .pulse-ring-rev {
+        transform-origin: 990px 155px;
+        animation: ringSpinRev 15s linear infinite;
+      }
+      @keyframes ringSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes ringSpinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      .blink-dot {
+        animation: blinkDot 1.8s ease-in-out infinite;
+      }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      .slash-draw {
+        stroke-dasharray: 420;
+        stroke-dashoffset: 420;
+        animation: drawSlash 1.8s ease-out forwards;
+      }
+      @keyframes drawSlash {
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="8" y="8" width="1184" height="324" rx="18" fill="url(#bgGrad)" stroke="url(#crimsonNeon)" stroke-width="1.5" stroke-opacity="0.55" />
+
+  <g clip-path="url(#cardClip)">
+    <!-- Ambient Stars -->
+    <circle cx="140" cy="52" r="1.2" fill="#E2E8F0" opacity="0.5" />
+    <circle cx="290" cy="36" r="1.5" fill="#38BDF8" opacity="0.7" />
+    <circle cx="480" cy="64" r="1" fill="#E2E8F0" opacity="0.4" />
+    <circle cx="670" cy="40" r="1.4" fill="#FF2E63" opacity="0.6" />
+    <circle cx="810" cy="72" r="1.2" fill="#A855F7" opacity="0.7" />
+    <circle cx="1110" cy="48" r="1.5" fill="#38BDF8" opacity="0.6" />
+
+    <!-- Perspective Cyber Horizon Grid -->
+    <g stroke="url(#gridFade)" stroke-width="1">
+      <line x1="8" y1="245" x2="1192" y2="245" opacity="0.35" />
+      <line x1="8" y1="265" x2="1192" y2="265" opacity="0.45" />
+      <line x1="8" y1="290" x2="1192" y2="290" opacity="0.55" />
+      <line x1="8" y1="318" x2="1192" y2="318" opacity="0.7" />
+      <line x1="600" y1="230" x2="80" y2="332" opacity="0.35" />
+      <line x1="600" y1="230" x2="260" y2="332" opacity="0.35" />
+      <line x1="600" y1="230" x2="430" y2="332" opacity="0.35" />
+      <line x1="600" y1="230" x2="600" y2="332" opacity="0.35" />
+      <line x1="600" y1="230" x2="770" y2="332" opacity="0.35" />
+      <line x1="600" y1="230" x2="940" y2="332" opacity="0.35" />
+      <line x1="600" y1="230" x2="1120" y2="332" opacity="0.35" />
+    </g>
+
+    <!-- Anime Crimson Moon + Cyber Torii / HUD Rings (Right Side) -->
+    <circle cx="990" cy="155" r="84" fill="url(#moonGrad)" filter="url(#glowStrong)" opacity="0.85" />
+    <circle cx="990" cy="155" r="98" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="14 8 4 8" opacity="0.65" class="pulse-ring" />
+    <circle cx="990" cy="155" r="114" stroke="#FF2E63" stroke-width="1" stroke-dasharray="28 14" opacity="0.45" class="pulse-ring-rev" />
+    <!-- Geometric Katana/Torii Silhouette -->
+    <path d="M915 112 L1065 112 L1058 122 L922 122 Z" fill="#090D16" stroke="#FF2E63" stroke-width="1.2" />
+    <path d="M936 122 L944 122 L944 235 L936 235 Z" fill="#090D16" />
+    <path d="M1036 122 L1044 122 L1044 235 L1036 235 Z" fill="#090D16" />
+    <rect x="928" y="142" width="124" height="6" fill="#090D16" stroke="#38BDF8" stroke-width="0.8" />
+    <text x="990" y="166" text-anchor="middle" class="hud-mono" fill="#E2E8F0" opacity="0.9">SYS // 01</text>
+
+    <!-- Sakura Petals Animated -->
+    <path d="M0,0 C4,-6 10,-6 12,0 C10,6 4,8 0,0 Z" fill="#FF4D8D" class="petal-1" transform="translate(260, 0)" />
+    <path d="M0,0 C5,-7 11,-7 13,0 C11,7 5,9 0,0 Z" fill="#FF75A8" class="petal-2" transform="translate(520, 0)" />
+    <path d="M0,0 C4,-5 9,-5 11,0 C9,5 4,7 0,0 Z" fill="#FF2E63" class="petal-3" transform="translate(760, 0)" />
+    <path d="M0,0 C5,-6 10,-6 12,0 C10,6 5,8 0,0 Z" fill="#F472B6" class="petal-4" transform="translate(940, 0)" />
+    <path d="M0,0 C4,-6 10,-6 12,0 C10,6 4,8 0,0 Z" fill="#FB7185" class="petal-5" transform="translate(1110, 0)" />
+
+    <!-- Top-Left HUD Status -->
+    <circle cx="62" cy="54" r="5" fill="#22C55E" class="blink-dot" filter="url(#glowSoft)" />
+    <text x="78" y="58" class="hud-mono" fill="#94A3B8">ONLINE // PUNE, INDIA · MIT-WPU</text>
+
+    <!-- Main Hero Typography -->
+    <text x="58" y="124" class="jp-sub" fill="#FF2E63">ハルシュ・シャー // NEURAL &amp; SPATIAL ENGINEER</text>
+    <text x="56" y="186" class="title-main" fill="#F8FAFC" filter="url(#glowSoft)">HARSH SHAH</text>
+
+    <!-- Animated Neon Slash Underline -->
+    <line x1="58" y1="204" x2="465" y2="204" stroke="url(#crimsonNeon)" stroke-width="3.5" stroke-linecap="round" class="slash-draw" filter="url(#glowSoft)" />
+
+    <!-- Subtitle -->
+    <text x="58" y="236" class="hud-mono" fill="#CBD5E1">COMPUTER VISION · AGENTIC AI · 3D WEBGL · FULL-STACK SYSTEMS</text>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M26 42 L26 24 L44 24" stroke="#38BDF8" stroke-width="2" />
+    <path d="M1174 42 L1174 24 L1156 24" stroke="#FF2E63" stroke-width="2" />
+    <path d="M26 298 L26 316 L44 316" stroke="#FF2E63" stroke-width="2" />
+    <path d="M1174 298 L1174 316 L1156 316" stroke="#38BDF8" stroke-width="2" />
+
+    <!-- Scanline Sweep -->
+    <rect x="8" y="0" width="1184" height="3" fill="url(#crimsonNeon)" opacity="0.25" class="scanline" />
+  </g>
+</svg>
