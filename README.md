@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/asta-hero.gif?v=3" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
+<img src="./assets/asta-hero-v2.gif" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
 
 <br/>
 
