@@ -2,10 +2,9 @@
 
 <img src="./assets/crimson-hero.gif?v=3" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
 
-<p align="center">
-  <img src="./assets/crimson-system-hud.svg?v=1" width="54%" alt="Live AI & Data Engineer System Telemetry" />
-  <img src="./assets/neural-impact-map.svg?v=1" width="45%" alt="AI & Data Engineering Impact Map" />
-</p>
+<br/>
+
+<img src="./assets/crimson-system-hud.svg?v=1" width="100%" alt="Live AI & Data Engineer System Telemetry" />
 
 </div>
 
