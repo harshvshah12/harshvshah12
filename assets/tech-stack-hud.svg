@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" fill="none">
+  <defs>
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12" />
+      <stop offset="100%" stop-color="#0E1324" />
+    </linearGradient>
+    <style>
+      .hud-cat {
+        font-family: 'JetBrains Mono', Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.8px;
+      }
+      .hud-item {
+        font-family: 'Segoe UI', -apple-system, Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #E2E8F0;
+      }
+      .hud-sub {
+        font-family: 'Segoe UI', -apple-system, Roboto, sans-serif;
+        font-size: 11.5px;
+        fill: #94A3B8;
+      }
+      .dot-live {
+        animation: pulseLive 2s ease-in-out infinite;
+      }
+      @keyframes pulseLive {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card 1: AI / Vision -->
+  <rect x="8" y="8" width="284" height="204" rx="14" fill="url(#hudBg)" stroke="#FF2E63" stroke-opacity="0.4" stroke-width="1.2" />
+  <circle cx="30" cy="34" r="4" fill="#FF2E63" class="dot-live" />
+  <text x="44" y="38" class="hud-cat" fill="#FF2E63">AI &amp; COMPUTER VISION</text>
+  <line x1="26" y1="54" x2="274" y2="54" stroke="#1E293B" stroke-width="1" />
+  <text x="28" y="82" class="hud-item">PyTorch · YOLOv8 · OpenCV</text>
+  <text x="28" y="100" class="hud-sub">Spatial detection &amp; heatmaps</text>
+  <text x="28" y="132" class="hud-item">MediaPipe · Gemini Vision</text>
+  <text x="28" y="150" class="hud-sub">Edge AR &amp; deepfake XAI</text>
+  <text x="28" y="182" class="hud-item">Sarvam AI · whisper.cpp</text>
+  <text x="28" y="200" class="hud-sub">Voice agents &amp; local STT</text>
+
+  <!-- Card 2: Frontend & 3D -->
+  <rect x="308" y="8" width="284" height="204" rx="14" fill="url(#hudBg)" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2" />
+  <circle cx="330" cy="34" r="4" fill="#38BDF8" class="dot-live" />
+  <text x="344" y="38" class="hud-cat" fill="#38BDF8">FRONTEND &amp; 3D WEBGL</text>
+  <line x1="326" y1="54" x2="574" y2="54" stroke="#1E293B" stroke-width="1" />
+  <text x="328" y="82" class="hud-item">Next.js 15 · React 19</text>
+  <text x="328" y="100" class="hud-sub">App Router, RSC &amp; TypeScript</text>
+  <text x="328" y="132" class="hud-item">Three.js · WebGL · GLSL</text>
+  <text x="328" y="150" class="hud-sub">3D portals &amp; geospatial maps</text>
+  <text x="328" y="182" class="hud-item">Tailwind CSS v4 · shadcn/ui</text>
+  <text x="328" y="200" class="hud-sub">Design systems &amp; motion</text>
+
+  <!-- Card 3: Backend & Data -->
+  <rect x="608" y="8" width="284" height="204" rx="14" fill="url(#hudBg)" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1.2" />
+  <circle cx="630" cy="34" r="4" fill="#A855F7" class="dot-live" />
+  <text x="644" y="38" class="hud-cat" fill="#A855F7">BACKEND &amp; DATA</text>
+  <line x1="626" y1="54" x2="874" y2="54" stroke="#1E293B" stroke-width="1" />
+  <text x="628" y="82" class="hud-item">FastAPI · Flask · Python</text>
+  <text x="628" y="100" class="hud-sub">Async ML inference APIs</text>
+  <text x="628" y="132" class="hud-item">PostgreSQL · Supabase</text>
+  <text x="628" y="150" class="hud-sub">Auth, RLS &amp; relational schemas</text>
+  <text x="628" y="182" class="hud-item">Scikit-learn · NumPy</text>
+  <text x="628" y="200" class="hud-sub">Fraud scoring &amp; optimization</text>
+
+  <!-- Card 4: Edge, Mobile & Infra -->
+  <rect x="908" y="8" width="284" height="204" rx="14" fill="url(#hudBg)" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.2" />
+  <circle cx="930" cy="34" r="4" fill="#34D399" class="dot-live" />
+  <text x="944" y="38" class="hud-cat" fill="#34D399">EDGE, GAME &amp; INFRA</text>
+  <line x1="926" y1="54" x2="1174" y2="54" stroke="#1E293B" stroke-width="1" />
+  <text x="928" y="82" class="hud-item">ESP32-CAM · IoT Streams</text>
+  <text x="928" y="100" class="hud-sub">Low-latency edge vision</text>
+  <text x="928" y="132" class="hud-item">Vercel · GitHub API · CI</text>
+  <text x="928" y="150" class="hud-sub">Autonomous deployments</text>
+  <text x="928" y="182" class="hud-item">Dart · Luau (Roblox)</text>
+  <text x="928" y="200" class="hud-sub">Cross-platform &amp; co-op games</text>
+</svg>
