@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" fill="none">
+  <defs>
+    <style>
+      .term-title { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 700; fill: #FF1E42; letter-spacing: 1px; }
+      .k { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #FF1E42; }
+      .v { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12.5px; fill: #E2E8F0; }
+      .dim { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #64748B; }
+      .blink { animation: blink 1.4s step-end infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="672" height="382" rx="14" fill="#0D0E12" stroke="#2A1215" stroke-width="1.5"/>
+  <circle cx="28" cy="26" r="5" fill="#FF1E42"/>
+  <circle cx="46" cy="26" r="5" fill="#7F1D1D"/>
+  <circle cx="64" cy="26" r="5" fill="#2A1215"/>
+  <text x="86" y="30" class="term-title">harshvshah12@neural-core ~ $ neofetch --live</text>
+  <line x1="18" y1="44" x2="662" y2="44" stroke="#2A1215" stroke-width="1"/>
+
+  <text x="26" y="76" class="k">IDENTITY    </text><text x="150" y="76" class="v">Harsh Shah · AI &amp; Data Engineer</text>
+  <text x="26" y="104" class="k">BASE        </text><text x="150" y="104" class="v">Pune, India · MIT-WPU</text>
+  <text x="26" y="132" class="k">SPECIALTY   </text><text x="150" y="132" class="v">Computer Vision · ML Pipelines · 3D Web</text>
+  <text x="26" y="160" class="k">SERVICES    </text><text x="150" y="160" class="v">End-to-End AI Systems · Data Ops · Edge CV</text>
+  <text x="26" y="188" class="k">CORE STACK  </text><text x="150" y="188" class="v">TypeScript, HTML, Python, JavaScript</text>
+  <text x="26" y="216" class="k">REPOS       </text><text x="150" y="216" class="v">33 original public systems</text>
+  <text x="26" y="244" class="k">VELOCITY    </text><text x="150" y="244" class="v">321 contributions (last 12 months)</text>
+  <text x="26" y="272" class="k">AVAILABILITY</text><text x="150" y="272" class="v">Open to AI / ML &amp; Data Engineering Roles</text>
+
+  <line x1="18" y1="298" x2="662" y2="298" stroke="#2A1215" stroke-width="1"/>
+  <text x="26" y="328" class="k">IMPACT &gt;</text>
+  <text x="112" y="328" class="v">Production ML inference, real-time telemetry &amp; fast shipping.</text>
+  <text x="26" y="360" class="dim">AUTO-SYNCED: 2026-12-10 04:42 IST</text>
+  <rect x="636" y="349" width="8" height="14" fill="#FF1E42" class="blink"/>
+</svg>
