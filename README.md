@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/asta-hero.gif" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
+<img src="./assets/asta-hero.gif?v=2" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
 
 <br/>
 
@@ -10,7 +10,7 @@
 
 ### Who I Am & What I Deliver
 
-I am an **AI & Data Engineer** studying Computer Science at **MIT-WPU, Pune**, focused on building systems where **real-time machine learning**, **computer vision**, and **production data pipelines** create measurable impact.
+I am an aspiring **Data Scientist & Data Engineer** studying Computer Science at **MIT-WPU, Pune**, focused on turning raw, high-dimensional data into **validated predictive models**, **reliable ETL pipelines**, and **production decision systems**.
 
 If your team brings me on board, I ship end-to-end—not just notebooks:
 - **Production Computer Vision & Edge AI:** Spatial detection, heatmap telemetry, and low-latency inference pipelines (`YOLOv8`, `OpenCV`, `MediaPipe`, `ESP32-CAM`).
@@ -78,7 +78,7 @@ If your team brings me on board, I ship end-to-end—not just notebooks:
 
 <div align="center">
 
-<p>Open to <b>AI / ML Engineering</b> &amp; <b>Data Engineering</b> roles, internships, and high-impact builds.</p>
+<p>Open to <b>Data Science</b>, <b>Data Engineering</b>, and <b>ML Engineering</b> internships &amp; full-time roles.</p>
 
 <p align="center">
   <a href="https://github.com/harshvshah12"><img src="./assets/btn-github.svg?v=1" height="36" alt="GitHub" /></a>&nbsp;
