@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="./assets/crimson-hero.gif?v=1" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
+<img src="./assets/crimson-hero.gif?v=2" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
 
 <br/>
 
 <a href="https://github.com/harshvshah12">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=FF1E42&center=true&vCenter=true&width=720&lines=AI%2FML+%26+Full-Stack+Engineer+%E2%80%94+Pune%2C+India;Computer+Vision+%C2%B7+YOLOv8+%C2%B7+MediaPipe+%C2%B7+Gemini+XAI;3D+WebGL+%26+Shaders+%C2%B7+Three.js+%C2%B7+Next.js+15+%C2%B7+React+19;Team+Vegapod+Hyperloop+%40+MIT-WPU+Pune" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=FF1E42&center=true&vCenter=true&width=720&lines=AI%2FML+%26+Full-Stack+Engineer+%E2%80%94+Pune%2C+India;Computer+Vision+%C2%B7+YOLOv8+%C2%B7+MediaPipe+%C2%B7+Gemini+XAI;3D+WebGL+%26+Shaders+%C2%B7+Three.js+%C2%B7+Next.js+15+%C2%B7+React+19;MIT-WPU+Pune+%C2%B7+Systems+%26+AI+Engineering" alt="Typing SVG" />
 </a>
 
 <br/>
 
 ![Location](https://img.shields.io/badge/Pune%2C%20India-0D0E12?style=for-the-badge&logo=googlemaps&logoColor=FF1E42&label=LOCATION&labelColor=09090B&color=991B1B)
-![Affiliation](https://img.shields.io/badge/MIT--WPU%20%C2%B7%20Vegapod%20Hyperloop-0D0E12?style=for-the-badge&logo=rocket&logoColor=FF1E42&label=TEAM&labelColor=09090B&color=991B1B)
+![Affiliation](https://img.shields.io/badge/MIT--WPU%20Pune-0D0E12?style=for-the-badge&logo=rocket&logoColor=FF1E42&label=UNIVERSITY&labelColor=09090B&color=991B1B)
 ![Focus](https://img.shields.io/badge/CV%20%C2%B7%20Agentic%20AI%20%C2%B7%203D%20Web-0D0E12?style=for-the-badge&logo=pytorch&logoColor=FF1E42&label=FOCUS&labelColor=09090B&color=991B1B)
 
 </div>
