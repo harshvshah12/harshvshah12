@@ -319,14 +319,14 @@ def write_system_hud(user: dict, repos: list, cc: dict):
   <text x="86" y="30" class="term-title">harshvshah12@neural-core ~ $ neofetch --live</text>
   <line x1="18" y1="44" x2="662" y2="44" stroke="#2A1215" stroke-width="1"/>
 
-  <text x="26" y="76" class="k">IDENTITY    </text><text x="150" y="76" class="v">Harsh Shah · Data Scientist &amp; Data Engineer</text>
+  <text x="26" y="76" class="k">IDENTITY    </text><text x="150" y="76" class="v">Harsh Shah · CS Student · Aspiring Data Scientist</text>
   <text x="26" y="104" class="k">BASE        </text><text x="150" y="104" class="v">Pune, India · MIT-WPU</text>
   <text x="26" y="132" class="k">SPECIALTY   </text><text x="150" y="132" class="v">Predictive ML · ETL Pipelines · Statistical Modeling</text>
   <text x="26" y="160" class="k">SERVICES    </text><text x="150" y="160" class="v">ML Modeling · Feature Engineering · Analytics · CV</text>
   <text x="26" y="188" class="k">CORE STACK  </text><text x="150" y="188" class="v">{top_langs}</text>
   <text x="26" y="216" class="k">REPOS       </text><text x="150" y="216" class="v">{len(own)} original public systems</text>
   <text x="26" y="244" class="k">VELOCITY    </text><text x="150" y="244" class="v">{total_contrib} contributions (last 12 months)</text>
-  <text x="26" y="272" class="k">AVAILABILITY</text><text x="150" y="272" class="v">Open to Data Science &amp; Data Engineering Roles</text>
+  <text x="26" y="272" class="k">AVAILABILITY</text><text x="150" y="272" class="v">Open to Data Science &amp; Data Eng Internships</text>
 
   <line x1="18" y1="298" x2="662" y2="298" stroke="#2A1215" stroke-width="1"/>
   <text x="26" y="328" class="k">IMPACT &gt;</text>
@@ -374,4 +374,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
