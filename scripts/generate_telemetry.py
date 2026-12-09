@@ -294,9 +294,10 @@ def write_system_hud(user: dict, repos: list, cc: dict):
     langs = {}
     for r in own:
         lg = r.get("language")
-        if lg:
+        if lg and lg.lower() not in ("html", "css"):
             langs[lg] = langs.get(lg, 0) + 1
-    top_langs = ", ".join(k for k, _ in sorted(langs.items(), key=lambda x: -x[1])[:4])
+    ordered = sorted(langs.items(), key=lambda x: (0 if x[0] == "Python" else 1, -x[1]))
+    top_langs = ", ".join(k for k, _ in ordered[:4])
     total_contrib = cc["contributionCalendar"]["totalContributions"]
     updated = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d %H:%M IST")
 
