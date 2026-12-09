@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 310" width="1120" height="310" fill="none">
+  <defs>
+    <filter id="glowR" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .h { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 14px; font-weight: 700; fill: #F8FAFC; }
+      .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #FF1E42; letter-spacing: 1.2px; }
+      .sub { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12px; fill: #94A3B8; }
+      .core { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 700; fill: #F8FAFC; }
+      .flow { stroke-dasharray: 8 6; animation: dash 1.6s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      .spin { transform-origin: 560px 155px; animation: spin 18s linear infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      .pulse { animation: p 2.2s ease-in-out infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="1112" height="302" rx="16" fill="#0D0E12" stroke="#2A1215" stroke-width="1.5"/>
+
+  <!-- Animated Flow Connectors -->
+  <path d="M 380 82 C 450 82, 470 155, 505 155" stroke="#FF1E42" stroke-width="1.8" class="flow"/>
+  <path d="M 380 228 C 450 228, 470 155, 505 155" stroke="#DC2626" stroke-width="1.8" class="flow"/>
+  <path d="M 740 82 C 670 82, 650 155, 615 155" stroke="#FF1E42" stroke-width="1.8" class="flow"/>
+  <path d="M 740 228 C 670 228, 650 155, 615 155" stroke="#DC2626" stroke-width="1.8" class="flow"/>
+
+  <!-- Center Neural Impact Core -->
+  <circle cx="560" cy="155" r="56" fill="#14090D" stroke="#FF1E42" stroke-width="1.8" filter="url(#glowR)"/>
+  <circle cx="560" cy="155" r="68" stroke="#FF1E42" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="10 8" class="spin"/>
+  <text x="560" y="150" text-anchor="middle" class="core">AI &amp; DATA</text>
+  <text x="560" y="168" text-anchor="middle" class="tag">CORE</text>
+
+  <!-- Node 1: Top-Left -->
+  <rect x="24" y="26" width="356" height="114" rx="12" fill="#121319" stroke="#3B151B" stroke-width="1.2"/>
+  <circle cx="44" cy="48" r="4" fill="#FF1E42" class="pulse"/>
+  <text x="58" y="52" class="tag">01 // COMPUTER VISION &amp; EDGE AI</text>
+  <text x="40" y="78" class="h">Real-Time Spatial &amp; Forensic Models</text>
+  <text x="40" y="100" class="sub">YOLOv8, OpenCV, MediaPipe &amp; Gemini XAI</text>
+  <text x="40" y="120" class="sub">Impact: Automated visual inspection &amp; edge latency</text>
+
+  <!-- Node 2: Bottom-Left -->
+  <rect x="24" y="170" width="356" height="114" rx="12" fill="#121319" stroke="#3B151B" stroke-width="1.2"/>
+  <circle cx="44" cy="192" r="4" fill="#FF1E42" class="pulse"/>
+  <text x="58" y="196" class="tag">02 // DATA &amp; ML PIPELINES</text>
+  <text x="40" y="222" class="h">Scoring, Forecasting &amp; Risk Engines</text>
+  <text x="40" y="244" class="sub">Python, FastAPI, PostgreSQL, Supabase &amp; Ensembles</text>
+  <text x="40" y="264" class="sub">Impact: Real-time fraud defense &amp; yield optimization</text>
+
+  <!-- Node 3: Top-Right -->
+  <rect x="740" y="26" width="356" height="114" rx="12" fill="#121319" stroke="#3B151B" stroke-width="1.2"/>
+  <circle cx="760" cy="48" r="4" fill="#FF1E42" class="pulse"/>
+  <text x="774" y="52" class="tag">03 // AGENTIC AI &amp; DEVTOOLS</text>
+  <text x="756" y="78" class="h">Autonomous Workflows &amp; Copilots</text>
+  <text x="756" y="100" class="sub">Next.js 15, TypeScript, Sarvam AI &amp; GitHub API</text>
+  <text x="756" y="120" class="sub">Impact: 10x faster team shipping &amp; CI automation</text>
+
+  <!-- Node 4: Bottom-Right -->
+  <rect x="740" y="170" width="356" height="114" rx="12" fill="#121319" stroke="#3B151B" stroke-width="1.2"/>
+  <circle cx="760" cy="192" r="4" fill="#FF1E42" class="pulse"/>
+  <text x="774" y="196" class="tag">04 // 3D SPATIAL &amp; FULL-STACK</text>
+  <text x="756" y="222" class="h">Interactive Visualization &amp; WebGL</text>
+  <text x="756" y="244" class="sub">Three.js, React 19, Tailwind v4 &amp; Geospatial Opt</text>
+  <text x="756" y="264" class="sub">Impact: Executive-grade decision dashboards</text>
+</svg>
