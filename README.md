@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/crimson-hero.gif?v=3" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
+<img src="./assets/crimson-hero.gif?v=4" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
 
 <br/>
 
@@ -89,6 +89,6 @@ If your team brings me on board, I ship end-to-end—not just notebooks:
   <a href="mailto:harshvshah2019@gmail.com"><img src="./assets/btn-email.svg?v=1" height="36" alt="Contact" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:450A0A,50:991B1B,100:FF1E42&height=80&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060203,50:8B0000,100:DC0A1C&height=80&section=footer&animation=fadeIn" width="100%" />
 
 </div>
