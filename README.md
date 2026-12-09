@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/asta-hero.gif?v=2" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
+<img src="./assets/asta-hero.gif?v=3" alt="Harsh Shah — Animated Crimson Cyber-Samurai Banner" width="100%" />
 
 <br/>
 
-<img src="./assets/crimson-system-hud.svg?v=1" width="100%" alt="Live AI & Data Engineer System Telemetry" />
+<img src="./assets/crimson-system-hud.svg?v=1" width="100%" alt="Live Student & Aspiring Data Scientist System Telemetry" />
 
 </div>
 
@@ -78,10 +78,10 @@ If your team brings me on board, I ship end-to-end—not just notebooks:
 
 <div align="center">
 
-<p>Open to <b>Data Science</b>, <b>Data Engineering</b>, and <b>ML Engineering</b> internships &amp; full-time roles.</p>
+<p>Passionate about <b>Data Science</b> &amp; <b>Data Engineering</b> — open to internships &amp; entry-level roles.</p>
 
 <p align="center">
-  <a href="https://github.com/harshvshah12"><img src="./assets/btn-github.svg?v=1" height="36" alt="GitHub" /></a>&nbsp;
+  <a href="https://harshvipulshah.vercel.app"><img src="./assets/btn-portfolio.svg?v=1" height="36" alt="Portfolio" /></a>&nbsp;`n  <a href="https://github.com/harshvshah12"><img src="./assets/btn-github.svg?v=1" height="36" alt="GitHub" /></a>&nbsp;
   <a href="https://github.com/harshvshah12?tab=repositories"><img src="./assets/btn-repos.svg?v=1" height="36" alt="Repositories" /></a>&nbsp;
   <a href="https://www.hackerrank.com/profile/HarshvShah"><img src="./assets/btn-hackerrank.svg?v=1" height="36" alt="HackerRank" /></a>&nbsp;
   <a href="https://www.credly.com/users/harsh-vipul-shah/badges/credly"><img src="./assets/btn-credly.svg?v=1" height="36" alt="Credly" /></a>&nbsp;
