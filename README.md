@@ -22,7 +22,7 @@ If your team brings me on board, I ship end-to-end—not just notebooks:
 ### `01 //` Capabilities & Organizational Impact
 
 <div align="center">
-  <img src="./assets/neural-impact-map.svg?v=1" width="100%" alt="AI & Data Engineering Capabilities and Impact" />
+  <img src="./assets/neural-impact-map.svg?v=2" width="100%" alt="AI & Data Engineering Capabilities and Impact" />
 </div>
 
 ---
