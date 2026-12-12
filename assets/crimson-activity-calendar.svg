@@ -17,7 +17,7 @@
   <rect x="4" y="4" width="1112" height="228" rx="14" fill="#0D0E12" stroke="#2A1215" stroke-width="1.5"/>
   <text x="28" y="34" class="title">362 contributions in the last year</text>
   <text x="290" y="34" class="mono">Current Streak: </text>
-  <text x="398" y="34" class="accent">4d</text>
+  <text x="398" y="34" class="accent">0d</text>
   <text x="438" y="34" class="mono">Best: </text>
   <text x="476" y="34" class="accent">5d</text>
   <text x="720" y="34" text-anchor="end" class="mono">Less</text>
@@ -409,6 +409,7 @@
   <rect x="808" y="111" width="12" height="12" rx="2.5" fill="#7F1D1D" class="cell" style="animation-delay:0.78s"/>
   <rect x="808" y="126" width="12" height="12" rx="2.5" fill="#FF1E42" class="cell" style="animation-delay:0.78s" filter="url(#redGlow)"/>
   <rect x="808" y="141" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.78s"/>
+  <rect x="808" y="156" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.78s"/>
   <line x1="846" y1="48" x2="846" y2="210" stroke="#2A1215" stroke-width="1.2"/>
   <text x="978" y="34" text-anchor="middle" class="title">Activity Overview</text>
   <line x1="926" y1="130" x2="1030" y2="130" stroke="#2A1215" stroke-width="2"/>
