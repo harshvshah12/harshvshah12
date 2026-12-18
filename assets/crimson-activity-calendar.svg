@@ -409,6 +409,7 @@
   <rect x="808" y="96" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.78s"/>
   <rect x="808" y="111" width="12" height="12" rx="2.5" fill="#7F1D1D" class="cell" style="animation-delay:0.78s"/>
   <rect x="808" y="126" width="12" height="12" rx="2.5" fill="#DC2626" class="cell" style="animation-delay:0.78s"/>
+  <rect x="808" y="141" width="12" height="12" rx="2.5" fill="#16181F" class="cell" style="animation-delay:0.78s"/>
   <line x1="846" y1="48" x2="846" y2="210" stroke="#2A1215" stroke-width="1.2"/>
   <text x="978" y="34" text-anchor="middle" class="title">Activity Overview</text>
   <line x1="926" y1="130" x2="1030" y2="130" stroke="#2A1215" stroke-width="2"/>
