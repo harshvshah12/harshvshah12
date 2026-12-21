@@ -26,68 +26,68 @@
   <circle cx="210" cy="144" r="56" stroke="#1E1418" stroke-width="1"/>
   <circle cx="210" cy="144" r="84" stroke="#1E1418" stroke-width="1"/>
   <line x1="210" y1="144" x2="210" y2="58" stroke="#FF1E42" stroke-opacity="0.35" stroke-width="1.5" class="radar-sweep"/>
-  <line x1="210.0" y1="122.0" x2="210.0" y2="66.2" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
-  <line x1="215.7" y1="122.7" x2="221.3" y2="101.8" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="210.0" y1="122.0" x2="210.0" y2="68.9" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
+  <line x1="215.7" y1="122.7" x2="221.0" y2="102.8" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
   <line x1="221.0" y1="124.9" x2="252.0" y2="71.3" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
-  <line x1="225.6" y1="128.4" x2="238.7" y2="115.3" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="229.1" y1="133.0" x2="247.8" y2="122.2" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="231.3" y1="138.3" x2="285.1" y2="123.9" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
+  <line x1="225.6" y1="128.4" x2="233.9" y2="120.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="229.1" y1="133.0" x2="244.4" y2="124.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="231.3" y1="138.3" x2="282.6" y2="124.6" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
   <line x1="232.0" y1="144.0" x2="232.0" y2="144.0" stroke="#2A1215" stroke-width="2" stroke-linecap="round"/>
   <line x1="231.3" y1="149.7" x2="231.3" y2="149.7" stroke="#2A1215" stroke-width="2" stroke-linecap="round"/>
-  <line x1="229.1" y1="155.0" x2="234.4" y2="158.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="225.6" y1="159.6" x2="238.7" y2="172.7" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="221.0" y1="163.1" x2="241.2" y2="198.0" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
-  <line x1="215.7" y1="165.3" x2="216.5" y2="168.2" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="210.0" y1="166.0" x2="210.0" y2="178.4" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="204.3" y1="165.3" x2="202.7" y2="171.2" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="199.0" y1="163.1" x2="188.2" y2="181.8" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="194.4" y1="159.6" x2="174.7" y2="179.3" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="190.9" y1="155.0" x2="185.6" y2="158.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="188.7" y1="149.7" x2="167.8" y2="155.3" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="188.0" y1="144.0" x2="169.4" y2="144.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="188.7" y1="138.3" x2="182.8" y2="136.7" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="190.9" y1="133.0" x2="172.2" y2="122.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
-  <line x1="194.4" y1="128.4" x2="155.0" y2="89.0" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
-  <line x1="199.0" y1="124.9" x2="177.3" y2="87.4" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
-  <line x1="204.3" y1="122.7" x2="198.7" y2="101.8" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="229.1" y1="155.0" x2="234.2" y2="158.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="225.6" y1="159.6" x2="238.1" y2="172.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="221.0" y1="163.1" x2="240.2" y2="196.3" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
+  <line x1="215.7" y1="165.3" x2="216.5" y2="168.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="210.0" y1="166.0" x2="210.0" y2="174.9" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="204.3" y1="165.3" x2="202.8" y2="171.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="199.0" y1="163.1" x2="188.7" y2="181.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="194.4" y1="159.6" x2="175.7" y2="178.3" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="190.9" y1="155.0" x2="185.8" y2="158.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="188.7" y1="149.7" x2="168.8" y2="155.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="188.0" y1="144.0" x2="170.3" y2="144.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="188.7" y1="138.3" x2="183.0" y2="136.8" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="190.9" y1="133.0" x2="175.6" y2="124.1" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="194.4" y1="128.4" x2="165.2" y2="99.2" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
+  <line x1="199.0" y1="124.9" x2="179.8" y2="91.7" stroke="#FF1E42" stroke-width="4" stroke-linecap="round"/>
+  <line x1="204.3" y1="122.7" x2="199.0" y2="102.8" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
   <text x="210" y="50" text-anchor="middle" class="t-lbl">00h</text>
   <text x="312" y="148" text-anchor="start" class="t-lbl">06h</text>
   <text x="210" y="250" text-anchor="middle" class="t-lbl">12h</text>
   <text x="108" y="148" text-anchor="end" class="t-lbl">18h</text>
   <text x="356" y="102" class="t-sub">SAMPLED COMMITS</text>
-  <text x="356" y="122" class="t-red">183 recent</text>
+  <text x="356" y="122" class="t-red">174 recent</text>
   <text x="356" y="154" class="t-sub">NIGHT OWL (22-05h)</text>
-  <text x="356" y="174" class="t-lbl">79 commits</text>
+  <text x="356" y="174" class="t-lbl">76 commits</text>
   <text x="356" y="206" class="t-sub">DAYLIGHT (05-22h)</text>
-  <text x="356" y="226" class="t-lbl">104 commits</text>
+  <text x="356" y="226" class="t-lbl">98 commits</text>
   <text x="592" y="34" class="t-head">WEEKDAY SHIPPING VELOCITY</text>
   <text x="1090" y="34" text-anchor="end" class="t-sub">LIVE TELEMETRY</text>
   <text x="592" y="77" class="t-lbl">MON</text>
   <rect x="644" y="66" width="360" height="14" rx="4" fill="#16181F"/>
-  <rect x="644" y="66" width="112" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
-  <text x="1090" y="77" text-anchor="end" class="t-lbl">20</text>
+  <rect x="644" y="66" width="87" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
+  <text x="1090" y="77" text-anchor="end" class="t-lbl">15</text>
   <text x="592" y="103" class="t-lbl">TUE</text>
   <rect x="644" y="92" width="360" height="14" rx="4" fill="#16181F"/>
-  <rect x="644" y="92" width="140" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
+  <rect x="644" y="92" width="145" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
   <text x="1090" y="103" text-anchor="end" class="t-lbl">25</text>
   <text x="592" y="129" class="t-lbl">WED</text>
   <rect x="644" y="118" width="360" height="14" rx="4" fill="#16181F"/>
-  <rect x="644" y="118" width="185" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
-  <text x="1090" y="129" text-anchor="end" class="t-lbl">33</text>
+  <rect x="644" y="118" width="180" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
+  <text x="1090" y="129" text-anchor="end" class="t-lbl">31</text>
   <text x="592" y="155" class="t-lbl">THU</text>
   <rect x="644" y="144" width="360" height="14" rx="4" fill="#16181F"/>
   <rect x="644" y="144" width="360" height="14" rx="4" fill="#FF1E42" class="bar-grow"/>
-  <text x="1090" y="155" text-anchor="end" class="t-lbl">64</text>
+  <text x="1090" y="155" text-anchor="end" class="t-lbl">62</text>
   <text x="592" y="181" class="t-lbl">FRI</text>
   <rect x="644" y="170" width="360" height="14" rx="4" fill="#16181F"/>
-  <rect x="644" y="170" width="28" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
+  <rect x="644" y="170" width="29" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
   <text x="1090" y="181" text-anchor="end" class="t-lbl">5</text>
   <text x="592" y="207" class="t-lbl">SAT</text>
   <rect x="644" y="196" width="360" height="14" rx="4" fill="#16181F"/>
-  <rect x="644" y="196" width="140" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
+  <rect x="644" y="196" width="145" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
   <text x="1090" y="207" text-anchor="end" class="t-lbl">25</text>
   <text x="592" y="233" class="t-lbl">SUN</text>
   <rect x="644" y="222" width="360" height="14" rx="4" fill="#16181F"/>
-  <rect x="644" y="222" width="61" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
+  <rect x="644" y="222" width="63" height="14" rx="4" fill="#B91C1C" class="bar-grow"/>
   <text x="1090" y="233" text-anchor="end" class="t-lbl">11</text>
 </svg>
